@@ -1,0 +1,24 @@
+{
+  "eventos": [
+    {
+      "id": "concurso-2026",
+      "titulo": "I Concurso Interno y Abierto de Marinera Limeña “Limeña Soy”",
+      "etiqueta": "Primera Edición 2026",
+      "fechaHora": "2026-12-05T21:00:00-05:00",
+      "lugar": "CSCM Breña",
+      "direccion": "[POR CONFIRMAR]",
+      "costo": "S/ 60 (incluye inscripción)",
+      "artistas": [
+        "Conjunto Musical de Sonia Valderrama",
+        "Carlos Castillo",
+        "Verna Blue",
+        "Majo Arana",
+        "Nataly Shantelle",
+        "y más artistas invitados"
+      ],
+      "whatsapp": "51986731753",
+      "mensajeWhatsapp": "Hola Limeña Soy, quiero inscribirme al I Concurso de Marinera Limeña del 5 de diciembre."
+    }
+  ],
+  "comunicados": []
+}

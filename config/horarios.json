@@ -1,0 +1,10 @@
+{
+  "semanasVisibles": 3,
+  "duracionMin": 60,
+  "whatsapp": "+51 986731753",
+  "profesores": [],
+  "slots": [
+    { "fecha": "2026-12-08", "hora": "18:00", "estado": "libre" },
+    { "fecha": "2026-12-08", "hora": "19:00", "estado": "ocupado" }
+  ]
+}

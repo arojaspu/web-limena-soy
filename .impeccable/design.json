@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-02T21:25:27-05:00",
+  "title": "Design System: Limeña Soy",
+  "extensions": {
+    "colorMeta": {
+      "petrol": {
+        "role": "primary",
+        "displayName": "Petroleum Ink",
+        "canonical": "#254A5C",
+        "tonalRamp": ["oklch(15% 0.021 231.3)", "oklch(25% 0.034 231.3)", "oklch(35% 0.048 231.3)", "oklch(45% 0.052 231.3)", "oklch(55% 0.052 231.3)", "oklch(65% 0.052 231.3)", "oklch(78% 0.052 231.3)", "oklch(95% 0.013 231.3)"]
+      },
+      "petrol-dark": {
+        "role": "primary",
+        "displayName": "Deep Petroleum",
+        "canonical": "#1B3644",
+        "tonalRamp": ["oklch(15% 0.016 232.7)", "oklch(25% 0.027 232.7)", "oklch(35% 0.038 232.7)", "oklch(45% 0.041 232.7)", "oklch(55% 0.041 232.7)", "oklch(65% 0.041 232.7)", "oklch(78% 0.041 232.7)", "oklch(95% 0.010 232.7)"]
+      },
+      "gold": {
+        "role": "secondary",
+        "displayName": "Marinera Gold",
+        "canonical": "#E8B33F",
+        "tonalRamp": ["oklch(15% 0.056 83.2)", "oklch(25% 0.093 83.2)", "oklch(35% 0.130 83.2)", "oklch(45% 0.142 83.2)", "oklch(55% 0.142 83.2)", "oklch(65% 0.142 83.2)", "oklch(78% 0.142 83.2)", "oklch(95% 0.035 83.2)"]
+      },
+      "gold-light": {
+        "role": "secondary",
+        "displayName": "Soft Gold",
+        "canonical": "#F2CF7A",
+        "tonalRamp": ["oklch(15% 0.044 87.7)", "oklch(25% 0.073 87.7)", "oklch(35% 0.103 87.7)", "oklch(45% 0.112 87.7)", "oklch(55% 0.112 87.7)", "oklch(65% 0.112 87.7)", "oklch(78% 0.112 87.7)", "oklch(95% 0.028 87.7)"]
+      },
+      "cream": {
+        "role": "neutral",
+        "displayName": "Warm Paper",
+        "canonical": "#FBF6EA",
+        "tonalRamp": ["oklch(15% 0.007 88.0)", "oklch(25% 0.011 88.0)", "oklch(35% 0.015 88.0)", "oklch(45% 0.017 88.0)", "oklch(55% 0.017 88.0)", "oklch(65% 0.017 88.0)", "oklch(78% 0.017 88.0)", "oklch(95% 0.004 88.0)"]
+      },
+      "cream-deep": {
+        "role": "neutral",
+        "displayName": "Practice Paper",
+        "canonical": "#F0E8D7",
+        "tonalRamp": ["oklch(15% 0.010 85.8)", "oklch(25% 0.016 85.8)", "oklch(35% 0.022 85.8)", "oklch(45% 0.024 85.8)", "oklch(55% 0.024 85.8)", "oklch(65% 0.024 85.8)", "oklch(78% 0.024 85.8)", "oklch(95% 0.006 85.8)"]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft Ink",
+        "canonical": "#405C69",
+        "tonalRamp": ["oklch(15% 0.016 228.5)", "oklch(25% 0.026 228.5)", "oklch(35% 0.036 228.5)", "oklch(45% 0.039 228.5)", "oklch(55% 0.039 228.5)", "oklch(65% 0.039 228.5)", "oklch(78% 0.039 228.5)", "oklch(95% 0.010 228.5)"]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Rule",
+        "canonical": "rgba(37, 74, 92, 0.28)",
+        "tonalRamp": ["oklch(15% 0.021 231.3)", "oklch(25% 0.034 231.3)", "oklch(35% 0.048 231.3)", "oklch(45% 0.052 231.3)", "oklch(55% 0.052 231.3)", "oklch(65% 0.052 231.3)", "oklch(78% 0.052 231.3)", "oklch(95% 0.013 231.3)"]
+      },
+      "focus": {
+        "role": "tertiary",
+        "displayName": "Focus Brown",
+        "canonical": "#8A5700",
+        "tonalRamp": ["oklch(15% 0.043 70.5)", "oklch(25% 0.071 70.5)", "oklch(35% 0.100 70.5)", "oklch(45% 0.108 70.5)", "oklch(55% 0.108 70.5)", "oklch(65% 0.108 70.5)", "oklch(78% 0.108 70.5)", "oklch(95% 0.027 70.5)"]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Editorial Serif",
+        "purpose": "Hero identity, section titles, and event headings."
+      },
+      "body": {
+        "displayName": "Practical Sans",
+        "purpose": "Navigation, event facts, schedule details, and actions."
+      }
+    },
+    "shadows": [
+      {
+        "name": "floating-contact",
+        "value": "0 4px 14px rgba(27, 54, 68, 0.24)",
+        "purpose": "Lift the fixed WhatsApp action above the paper surface."
+      }
+    ],
+    "motion": [
+      {
+        "name": "quiet-state",
+        "value": "160ms ease-out",
+        "purpose": "Color and border changes on interactive controls."
+      },
+      {
+        "name": "event-arrival",
+        "value": "500ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "A single, restrained entrance for the featured event."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "header-and-hero",
+        "value": "680px"
+      },
+      {
+        "name": "calendar-week-view",
+        "value": "760px"
+      },
+      {
+        "name": "wide-gutters",
+        "value": "960px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Reservation Action",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Gold action for the next important step.",
+      "html": "<a class=\"ds-button\" href=\"#calendario\">Reservar clase</a>",
+      "css": ".ds-button{display:inline-flex;min-height:2.9rem;align-items:center;justify-content:center;padding:.68rem 1rem;border:1px solid transparent;border-radius:4px;color:var(--petrol-dark);background:var(--gold);font:700 .92rem/1.2 var(--body);text-decoration:none;transition:background-color 160ms ease-out,color 160ms ease-out}.ds-button:hover{background:var(--gold-light)}.ds-button:focus-visible{outline:3px solid var(--focus);outline-offset:3px}"
+    },
+    {
+      "name": "Dark WhatsApp Action",
+      "kind": "button",
+      "refersTo": "button-dark",
+      "description": "Secondary WhatsApp action on the paper surface.",
+      "html": "<a class=\"ds-button-dark\" href=\"https://wa.me/\">WhatsApp</a>",
+      "css": ".ds-button-dark{display:inline-flex;min-height:2.9rem;align-items:center;justify-content:center;padding:.68rem 1rem;border:1px solid transparent;border-radius:4px;color:var(--cream);background:var(--petrol-dark);font:700 .92rem/1.2 var(--body);text-decoration:none;transition:background-color 160ms ease-out,color 160ms ease-out}.ds-button-dark:hover{color:var(--petrol-dark);background:var(--gold-light)}.ds-button-dark:focus-visible{outline:3px solid var(--focus);outline-offset:3px}"
+    },
+    {
+      "name": "Featured Event Entry",
+      "kind": "custom",
+      "description": "Editorial event record with date stamp and a direct action.",
+      "html": "<article class=\"ds-event\"><div class=\"ds-stamp\"><strong>05</strong><span>Dic</span></div><div><h3>I Concurso Interno y Abierto de Marinera Limeña</h3><p>Sábado, 5 de diciembre · CSCM Breña</p><a href=\"#eventos\">Inscribirme por WhatsApp</a></div></article>",
+      "css": ".ds-event{display:grid;grid-template-columns:3.4rem minmax(0,1fr);gap:1rem;padding:1.35rem 0;border-block:1px solid var(--line);color:var(--petrol-dark);font-family:var(--body)}.ds-stamp{display:grid;width:3.4rem;height:4.1rem;align-content:center;justify-items:center;border:1px solid var(--gold);background:var(--cream-deep);font-family:var(--display);line-height:1}.ds-stamp strong{font-size:1.65rem}.ds-stamp span{margin-top:.25rem;color:var(--petrol);font:700 .7rem var(--body);letter-spacing:.08em;text-transform:uppercase}.ds-event h3{margin:0;color:var(--petrol-dark);font:700 1.5rem/1.12 var(--display)}.ds-event p{color:var(--ink-soft)}.ds-event a{color:var(--petrol-dark);text-decoration-thickness:1px;text-underline-offset:.2em}.ds-event a:hover{color:var(--focus)}.ds-event a:focus-visible{outline:3px solid var(--focus);outline-offset:3px}"
+    },
+    {
+      "name": "Available Class Slot",
+      "kind": "custom",
+      "refersTo": "slot-free",
+      "description": "Available time with a gold marker and WhatsApp handoff.",
+      "html": "<a class=\"ds-slot\" href=\"https://wa.me/\"><time>18:00</time><span>Libre</span></a>",
+      "css": ".ds-slot{display:flex;width:100%;min-height:3.2rem;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem .8rem;border:1px solid var(--petrol);border-radius:4px;color:var(--petrol-dark);background:transparent;font:400 1rem/1.4 var(--body);font-variant-numeric:tabular-nums;text-decoration:none}.ds-slot span{color:var(--petrol);font-size:.82rem;font-weight:700}.ds-slot span:before{display:inline-block;width:.4rem;height:.4rem;margin-right:.4rem;border-radius:50%;background:var(--gold);content:\"\"}.ds-slot:hover{border-color:var(--petrol-dark);background:var(--cream)}.ds-slot:focus-visible{outline:3px solid var(--focus);outline-offset:3px}"
+    },
+    {
+      "name": "Occupied Class Slot",
+      "kind": "custom",
+      "refersTo": "slot-occupied",
+      "description": "Unavailable time that cannot be booked.",
+      "html": "<button class=\"ds-slot-occupied\" type=\"button\" disabled><time>19:00</time><span>Ocupado</span></button>",
+      "css": ".ds-slot-occupied{display:flex;width:100%;min-height:3.2rem;align-items:center;justify-content:space-between;gap:1rem;padding:.6rem .8rem;border:1px solid var(--line);border-radius:4px;color:var(--ink-soft);background:var(--cream-deep);font:400 1rem/1.4 var(--body);font-variant-numeric:tabular-nums;text-align:left;text-decoration:line-through;text-decoration-color:var(--petrol);text-decoration-thickness:1px;cursor:not-allowed}.ds-slot-occupied span{text-decoration:none}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Cuaderno de ensayo",
+    "overview": "The page reads as one editorial record: cream paper, petroleum-blue ink, fine rules, and small gold marks inspired by the brand's pearl details. Bodoni Moda gives the school and event a warm, ceremonial voice; Lato keeps dates, availability, and actions quick to scan.\n\nThe visual language stays restrained so the real event and the class calendar lead. It uses no invented photography or literal notebook illustration.",
+    "keyCharacteristics": [
+      "A single paper-colored canvas framed by petroleum blue.",
+      "Gold reserved for actions, date stamps, and pearl-like accents.",
+      "Editorial serif headlines paired with practical sans-serif details.",
+      "Fine dividers and open spacing instead of stacked generic cards."
+    ],
+    "rules": [
+      {
+        "name": "The Pearl Rule",
+        "body": "Use gold for actions and a few precise dots or date marks; do not turn it into a broad decorative texture.",
+        "section": "colors"
+      },
+      {
+        "name": "The Type Rule",
+        "body": "Let Bodoni Moda carry identity and hierarchy; keep dates and interactive details in Lato with natural Spanish capitalization.",
+        "section": "typography"
+      },
+      {
+        "name": "The Paper Depth Rule",
+        "body": "Prefer tonal paper changes and full, fine borders; reserve the soft offset shadow for the floating contact action.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do keep petroleum, gold, and cream as the dominant identity colors.",
+      "Do use fine rules and sparse gold dots to organize information.",
+      "Do give headlines an editorial serif voice and keep functional details in a readable sans-serif.",
+      "Do preserve natural Spanish date capitalization and visible keyboard focus."
+    ],
+    "donts": [
+      "Don't use unapproved logos, event posters, or academy imagery as decoration.",
+      "Don't invent schedules, prices, addresses, teachers, or other pending facts.",
+      "Don't turn the page into a grid of identical rounded cards or add gradients and glow effects.",
+      "Don't make demo availability look like a confirmed, shared schedule."
+    ]
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "nombre": "Limeña Soy",
+  "descriptor": "Escuela de Danza",
+  "disciplina": "Marinera limeña",
+  "metaDescription": "Limeña Soy · Escuela de Danza. Marinera limeña, clases particulares y eventos.",
+  "volverInicio": "Volver al inicio",
+  "mensajeContacto": "Hola Limeña Soy, quisiera recibir información sobre clases y actividades.",
+  "frase": "Marinera limeña, música en vivo y momentos para compartir.",
+  "navegacion": [
+    { "texto": "Concurso", "destino": "#eventos" },
+    { "texto": "Clases", "destino": "#calendario" },
+    { "texto": "Información", "destino": "#informacion" },
+    { "texto": "Contacto", "destino": "#contacto" }
+  ],
+  "hero": {
+    "titulo": "Limeña Soy",
+    "descriptor": "Escuela de Danza · Marinera limeña",
+    "texto": "Encuentra tu próxima clase particular o acompáñanos en una noche de marinera limeña con música en vivo.",
+    "accionPrimaria": "Reservar clase",
+    "accionSecundaria": "WhatsApp"
+  },
+  "eventos": {
+    "titulo": "Una noche para encontrarnos",
+    "introduccion": "Elige cómo participar y encuentra aquí la información del próximo encuentro.",
+    "proximos": "Próximos eventos",
+    "anteriores": "Eventos anteriores",
+    "sinProximos": "Por ahora no hay eventos próximos publicados.",
+    "sinAnteriores": "Todavía no hay eventos anteriores.",
+    "inscribirme": "Inscribirme por WhatsApp",
+    "cuentaRegresiva": "Faltan",
+    "dias": "días",
+    "horas": "horas",
+    "minutos": "minutos",
+    "finalizado": "Este evento ya se realizó.",
+    "artistas": "Artistas",
+    "lugar": "Lugar",
+    "direccion": "Dirección",
+    "costo": "Costo",
+    "fecha": "Fecha",
+    "hora": "Hora"
+  },
+  "comoFunciona": {
+    "titulo": "Tu clase, en tres pasos",
+    "pasos": [
+      { "titulo": "Elige un horario", "texto": "Mira los espacios disponibles para una clase particular." },
+      { "titulo": "Confirma por WhatsApp", "texto": "Envía tu solicitud con el día y la hora que elegiste." },
+      { "titulo": "Ven a tu clase", "texto": "Te responderemos para coordinar los detalles." }
+    ]
+  },
+  "calendario": {
+    "titulo": "Encuentra tu momento para bailar",
+    "descripcion": "Elige un horario libre para solicitar una clase particular.",
+    "avisoDemo": "Estos horarios son datos de demostración; no representan disponibilidad real.",
+    "previewTitulo": "Registro de horarios",
+    "previewEtiqueta": "Datos de demostración",
+    "previewAccion": "Ver calendario",
+    "admin": "Modo de edición local activo: toca un horario para alternar su estado.",
+    "restablecer": "Restablecer horarios",
+    "sinHorarios": "No hay horarios publicados para este día.",
+    "slotLibre": "Libre",
+    "slotOcupado": "Ocupado",
+    "elegirDia": "Elige un día",
+    "semanaAnterior": "Semana anterior",
+    "semanaSiguiente": "Semana siguiente",
+    "mensajeReserva": "Hola Limeña Soy, quiero reservar una clase particular el {dia} {fecha} a las {hora}.",
+    "avisoGuardado": "No se pudo guardar el cambio en este navegador. El horario no se modificó.",
+    "avisoDatosGuardados": "No se pudieron leer los cambios guardados; restablece los horarios de demostración."
+  },
+  "informacion": {
+    "titulo": "También puedes conocernos",
+    "niveles": {
+      "titulo": "Niveles y clases grupales",
+      "texto": "Horarios, niveles, edades y sedes: [POR CONFIRMAR]."
+    },
+    "tarifas": {
+      "titulo": "Tarifas",
+      "texto": "Precios de clases y mensualidades: [POR CONFIRMAR]."
+    },
+    "preguntas": {
+      "titulo": "Preguntas frecuentes",
+      "items": [
+        { "pregunta": "¿Necesito experiencia para empezar?", "respuesta": "[POR CONFIRMAR]" },
+        { "pregunta": "¿Qué ropa llevo a mi clase?", "respuesta": "[POR CONFIRMAR]" },
+        { "pregunta": "¿Qué nivel me toca?", "respuesta": "[POR CONFIRMAR]" },
+        { "pregunta": "¿Puedo ir sin pareja?", "respuesta": "[POR CONFIRMAR]" }
+      ]
+    }
+  },
+  "contacto": {
+    "titulo": "Sigamos en contacto",
+    "whatsapp": "51986731753",
+    "telefonoVisible": "+51 986 731 753",
+    "whatsappTexto": "WhatsApp para inscripciones al concurso y solicitudes de clases particulares",
+    "instagramUrl": "https://www.instagram.com/limena.soy",
+    "instagramTexto": "@limena.soy",
+    "direccion": "[POR CONFIRMAR]",
+    "direccionEtiqueta": "Dirección de la academia"
+  },
+  "pie": "Limeña Soy · Escuela de Danza",
+  "whatsappFlotante": "WhatsApp"
+}
