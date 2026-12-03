@@ -64,11 +64,12 @@ Las confirmaciones 2–3 no detienen la estructura ni los datos que ya están co
 - [x] Slots de demostración etiquetados; slot libre abre el mensaje de reserva correcto y los ocupados aparecen deshabilitados/tachados.
 - [x] `?admin=1` alterna estados, persiste en `localStorage` y permite restablecer.
 - [x] No hay datos reales inventados, rutas absolutas ni recursos sin autorización.
-- [ ] GitHub Pages sirve la versión publicada y ésta fue abierta desde otro dispositivo.
+- [x] GitHub Pages sirve la versión publicada desde `main` y la URL pública responde.
+- [ ] Abrir la URL pública desde otro dispositivo físico.
 
 ### Estado de ejecución — 2 de diciembre de 2026
 
-La implementación local y las verificaciones funcionales/responsivas están completas. La publicación queda pendiente: el repositorio está privado y GitHub Pages aún no está configurado. No se cambió la visibilidad ni se publicó código; hace falta autorización para hacer pública la página y el repositorio si se mantiene el plan de GitHub Pages.
+La implementación, las verificaciones funcionales/responsivas y la publicación están completas. El repositorio es público y GitHub Pages sirve el sitio desde `main` en https://arojaspu.github.io/web-limena-soy/; se comprobó la respuesta HTTP 200 y la experiencia a 375 px. Sólo falta abrir la URL en otro dispositivo físico.
 
 ## Riesgos y mitigaciones
 

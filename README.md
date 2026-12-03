@@ -24,4 +24,6 @@ Añade `?admin=1` a la URL para alternar estados de horarios en ese navegador. L
 
 ## Publicación
 
-Publica la rama `main` desde la raíz del repositorio en GitHub Pages. La página usa rutas relativas y no requiere build.
+Demo pública: https://arojaspu.github.io/web-limena-soy/
+
+La rama `main` se publica desde la raíz del repositorio en GitHub Pages. La página usa rutas relativas y no requiere build.
